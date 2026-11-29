@@ -1,28 +1,6 @@
 [
   {
     "symbol": "LINK",
-    "ts": "2026-07-30T12:00:51Z",
-    "horizon_days": 1,
-    "features": [
-      "iv",
-      "rv7",
-      "rv30",
-      "mom7",
-      "mom30",
-      "rsi14",
-      "iv_minus_rv30"
-    ],
-    "sample_size": 364,
-    "predicted_return": -0.01795125080844273,
-    "next_day_return_pred": -0.01795125080844273,
-    "prob_up": 0.19046702217960007,
-    "rmse": 0.04165188845361043,
-    "auc": 0.47518431936702027,
-    "model": "histgb",
-    "for_date": "2026-07-30"
-  },
-  {
-    "symbol": "LINK",
     "ts": "2026-07-30T14:27:03Z",
     "horizon_days": 1,
     "features": [
@@ -21995,6 +21973,28 @@
     "next_day_return_pred": 0.004568743732864443,
     "prob_up": 0.7057662508191308,
     "rmse": 0.03810852237667872,
+    "auc": 0.5387402204836416,
+    "model": "histgb",
+    "for_date": "2026-11-29"
+  },
+  {
+    "symbol": "LINK",
+    "ts": "2026-11-29T17:43:25Z",
+    "horizon_days": 1,
+    "features": [
+      "iv",
+      "rv7",
+      "rv30",
+      "mom7",
+      "mom30",
+      "rsi14",
+      "iv_minus_rv30"
+    ],
+    "sample_size": 364,
+    "predicted_return": 0.006679942389450402,
+    "next_day_return_pred": 0.006679942389450402,
+    "prob_up": 0.7057662508191308,
+    "rmse": 0.03810565614940467,
     "auc": 0.5387402204836416,
     "model": "histgb",
     "for_date": "2026-11-29"
