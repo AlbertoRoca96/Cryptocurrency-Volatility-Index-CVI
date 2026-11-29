@@ -1,7 +1,7 @@
 [
   {
     "symbol": "BTC",
-    "ts": "2026-11-29T08:40:28Z",
+    "ts": "2026-11-29T15:30:59Z",
     "horizon_days": 1,
     "features": [
       "iv",
@@ -13,17 +13,17 @@
       "iv_minus_rv30"
     ],
     "sample_size": 364,
-    "predicted_return": -0.005144854236385809,
-    "next_day_return_pred": -0.005144854236385809,
-    "prob_up": 0.5677536165040112,
-    "rmse": 0.025399470201715263,
-    "auc": 0.5132814238042269,
+    "predicted_return": -0.010195825759508273,
+    "next_day_return_pred": -0.010195825759508273,
+    "prob_up": 0.4675633426270748,
+    "rmse": 0.02539735266700381,
+    "auc": 0.5197918519836329,
     "model": "histgb",
     "for_date": "2026-11-29"
   },
   {
     "symbol": "ETH",
-    "ts": "2026-11-29T08:40:29Z",
+    "ts": "2026-11-29T15:31:00Z",
     "horizon_days": 1,
     "features": [
       "iv",
@@ -35,17 +35,17 @@
       "iv_minus_rv30"
     ],
     "sample_size": 364,
-    "predicted_return": -0.018212496629923938,
-    "next_day_return_pred": -0.018212496629923938,
-    "prob_up": 0.158264513960712,
-    "rmse": 0.033937751031699756,
-    "auc": 0.5115338459487088,
+    "predicted_return": -0.001267410245868377,
+    "next_day_return_pred": -0.001267410245868377,
+    "prob_up": 0.6859215956310859,
+    "rmse": 0.033942063149213775,
+    "auc": 0.5157805832147937,
     "model": "histgb",
     "for_date": "2026-11-29"
   },
   {
     "symbol": "LINK",
-    "ts": "2026-11-29T08:40:29Z",
+    "ts": "2026-11-29T15:31:01Z",
     "horizon_days": 1,
     "features": [
       "iv",
@@ -57,10 +57,10 @@
       "iv_minus_rv30"
     ],
     "sample_size": 364,
-    "predicted_return": 0.0035344986093496754,
-    "next_day_return_pred": 0.0035344986093496754,
-    "prob_up": 0.7438759511279397,
-    "rmse": 0.038090614760654604,
+    "predicted_return": 0.004568743732864443,
+    "next_day_return_pred": 0.004568743732864443,
+    "prob_up": 0.7057662508191308,
+    "rmse": 0.03810852237667872,
     "auc": 0.5387402204836416,
     "model": "histgb",
     "for_date": "2026-11-29"
