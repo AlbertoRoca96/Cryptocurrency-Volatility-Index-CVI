@@ -1,28 +1,6 @@
 [
   {
     "symbol": "BTC",
-    "ts": "2026-07-31T16:55:31Z",
-    "horizon_days": 1,
-    "features": [
-      "iv",
-      "rv7",
-      "rv30",
-      "mom7",
-      "mom30",
-      "rsi14",
-      "iv_minus_rv30"
-    ],
-    "sample_size": 364,
-    "predicted_return": -0.0031433543040448727,
-    "next_day_return_pred": -0.0031433543040448727,
-    "prob_up": 0.3916873516291089,
-    "rmse": 0.025179573909783017,
-    "auc": 0.44761160714285714,
-    "model": "histgb",
-    "for_date": "2026-07-31"
-  },
-  {
-    "symbol": "BTC",
     "ts": "2026-07-31T18:41:31Z",
     "horizon_days": 1,
     "features": [
@@ -21995,6 +21973,28 @@
     "next_day_return_pred": 0.002720031438297625,
     "prob_up": 0.5144581191111443,
     "rmse": 0.02402026670326303,
+    "auc": 0.5313111545988258,
+    "model": "histgb",
+    "for_date": "2026-12-04"
+  },
+  {
+    "symbol": "BTC",
+    "ts": "2026-12-04T16:56:08Z",
+    "horizon_days": 1,
+    "features": [
+      "iv",
+      "rv7",
+      "rv30",
+      "mom7",
+      "mom30",
+      "rsi14",
+      "iv_minus_rv30"
+    ],
+    "sample_size": 364,
+    "predicted_return": 0.004207629529433201,
+    "next_day_return_pred": 0.004207629529433201,
+    "prob_up": 0.40414933395555824,
+    "rmse": 0.024071803705072434,
     "auc": 0.5313111545988258,
     "model": "histgb",
     "for_date": "2026-12-04"
