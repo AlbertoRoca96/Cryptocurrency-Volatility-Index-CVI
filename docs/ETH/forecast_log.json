@@ -1,28 +1,6 @@
 [
   {
     "symbol": "ETH",
-    "ts": "2026-07-31T20:35:09Z",
-    "horizon_days": 1,
-    "features": [
-      "iv",
-      "rv7",
-      "rv30",
-      "mom7",
-      "mom30",
-      "rsi14",
-      "iv_minus_rv30"
-    ],
-    "sample_size": 364,
-    "predicted_return": 0.006603937927486837,
-    "next_day_return_pred": 0.006603937927486837,
-    "prob_up": 0.7275746908057757,
-    "rmse": 0.03619435896184211,
-    "auc": 0.49753234627184206,
-    "model": "histgb",
-    "for_date": "2026-07-31"
-  },
-  {
-    "symbol": "ETH",
     "ts": "2026-07-31T22:13:54Z",
     "horizon_days": 1,
     "features": [
@@ -21998,5 +21976,27 @@
     "auc": 0.4947775456686963,
     "model": "histgb",
     "for_date": "2026-12-04"
+  },
+  {
+    "symbol": "ETH",
+    "ts": "2026-12-05T07:31:45Z",
+    "horizon_days": 1,
+    "features": [
+      "iv",
+      "rv7",
+      "rv30",
+      "mom7",
+      "mom30",
+      "rsi14",
+      "iv_minus_rv30"
+    ],
+    "sample_size": 364,
+    "predicted_return": 0.013187430903541117,
+    "next_day_return_pred": 0.013187430903541117,
+    "prob_up": 0.7306320635206548,
+    "rmse": 0.032505433566380075,
+    "auc": 0.5151137980085349,
+    "model": "histgb",
+    "for_date": "2026-12-05"
   }
 ]

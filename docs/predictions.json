@@ -1,7 +1,7 @@
 [
   {
     "symbol": "BTC",
-    "ts": "2026-12-04T23:51:48Z",
+    "ts": "2026-12-05T07:31:45Z",
     "horizon_days": 1,
     "features": [
       "iv",
@@ -13,17 +13,17 @@
       "iv_minus_rv30"
     ],
     "sample_size": 364,
-    "predicted_return": -0.039820449973142547,
-    "next_day_return_pred": -0.039820449973142547,
-    "prob_up": 0.39150995273420724,
-    "rmse": 0.02559616412527964,
-    "auc": 0.5313111545988258,
+    "predicted_return": -0.02568189480063553,
+    "next_day_return_pred": -0.02568189480063553,
+    "prob_up": 0.25950558163907594,
+    "rmse": 0.026189763717733554,
+    "auc": 0.511857619577308,
     "model": "histgb",
-    "for_date": "2026-12-04"
+    "for_date": "2026-12-05"
   },
   {
     "symbol": "ETH",
-    "ts": "2026-12-04T23:51:49Z",
+    "ts": "2026-12-05T07:31:45Z",
     "horizon_days": 1,
     "features": [
       "iv",
@@ -35,17 +35,17 @@
       "iv_minus_rv30"
     ],
     "sample_size": 364,
-    "predicted_return": -0.011417459797399963,
-    "next_day_return_pred": -0.011417459797399963,
-    "prob_up": 0.4057129324468951,
-    "rmse": 0.03301891994078432,
-    "auc": 0.4947775456686963,
+    "predicted_return": 0.013187430903541117,
+    "next_day_return_pred": 0.013187430903541117,
+    "prob_up": 0.7306320635206548,
+    "rmse": 0.032505433566380075,
+    "auc": 0.5151137980085349,
     "model": "histgb",
-    "for_date": "2026-12-04"
+    "for_date": "2026-12-05"
   },
   {
     "symbol": "LINK",
-    "ts": "2026-12-04T23:51:50Z",
+    "ts": "2026-12-05T07:31:46Z",
     "horizon_days": 1,
     "features": [
       "iv",
@@ -57,12 +57,12 @@
       "iv_minus_rv30"
     ],
     "sample_size": 364,
-    "predicted_return": 0.004835018561271483,
-    "next_day_return_pred": 0.004835018561271483,
-    "prob_up": 0.5846765856329312,
-    "rmse": 0.03733731524079243,
-    "auc": 0.5616109530583215,
+    "predicted_return": 0.011558306979351245,
+    "next_day_return_pred": 0.011558306979351245,
+    "prob_up": 0.7579282206146335,
+    "rmse": 0.037653389238398005,
+    "auc": 0.5315347348771057,
     "model": "histgb",
-    "for_date": "2026-12-04"
+    "for_date": "2026-12-05"
   }
 ]
