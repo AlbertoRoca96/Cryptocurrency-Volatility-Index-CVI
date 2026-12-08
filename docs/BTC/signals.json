@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-11-19T03:14:03.515Z",
-    "recommendation": "Hold",
-    "strength": 0,
-    "size_hint": 0.5,
-    "reason": "",
-    "last_iv": 0.013271430552871624,
-    "ema20": 0.013954457276224524,
-    "ema100": 0.017864297420554735
-  },
-  {
     "ts": "2026-11-19T12:52:17.769Z",
     "recommendation": "Short Volatility",
     "strength": 0.6,
@@ -498,5 +488,15 @@
     "last_iv": 0.04513025177680454,
     "ema20": 0.038318265864246276,
     "ema100": 0.03335221004773793
+  },
+  {
+    "ts": "2026-12-08T20:17:53.498Z",
+    "recommendation": "Short Volatility",
+    "strength": 0.6,
+    "size_hint": 0.8,
+    "reason": "IV at 90th percentile",
+    "last_iv": 0.051110328535709,
+    "ema20": 0.03953655754724272,
+    "ema100": 0.03370385595839082
   }
 ]

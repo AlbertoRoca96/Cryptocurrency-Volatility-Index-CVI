@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-11-19T03:14:06.688Z",
-    "recommendation": "Short Volatility",
-    "strength": 1,
-    "size_hint": 1,
-    "reason": "EMA20 > EMA100 (bullish IV trend); IV at 90th percentile",
-    "last_iv": 0.06583035675420755,
-    "ema20": 0.03939990073565134,
-    "ema100": 0.03852773694823767
-  },
-  {
     "ts": "2026-11-19T12:52:24.277Z",
     "recommendation": "Long Volatility",
     "strength": 1,
@@ -498,5 +488,15 @@
     "last_iv": 0.07201850306079441,
     "ema20": 0.05595141433157103,
     "ema100": 0.050928455919179286
+  },
+  {
+    "ts": "2026-12-08T20:18:35.979Z",
+    "recommendation": "Short Volatility",
+    "strength": 0.6,
+    "size_hint": 0.8,
+    "reason": "IV at 90th percentile",
+    "last_iv": 0.0951150082498955,
+    "ema20": 0.05968128041903051,
+    "ema100": 0.05180343715345089
   }
 ]
