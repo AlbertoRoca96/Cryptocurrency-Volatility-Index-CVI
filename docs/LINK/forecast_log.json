@@ -1,28 +1,6 @@
 [
   {
     "symbol": "LINK",
-    "ts": "2026-08-03T04:43:23Z",
-    "horizon_days": 1,
-    "features": [
-      "iv",
-      "rv7",
-      "rv30",
-      "mom7",
-      "mom30",
-      "rsi14",
-      "iv_minus_rv30"
-    ],
-    "sample_size": 364,
-    "predicted_return": -0.00794964665778966,
-    "next_day_return_pred": -0.00794964665778966,
-    "prob_up": 0.16555237146489768,
-    "rmse": 0.04159874909613168,
-    "auc": 0.4948975004495595,
-    "model": "histgb",
-    "for_date": "2026-08-03"
-  },
-  {
-    "symbol": "LINK",
     "ts": "2026-08-03T09:00:13Z",
     "horizon_days": 1,
     "features": [
@@ -21998,5 +21976,27 @@
     "auc": 0.49782135076252726,
     "model": "histgb",
     "for_date": "2026-12-13"
+  },
+  {
+    "symbol": "LINK",
+    "ts": "2026-12-14T07:43:54Z",
+    "horizon_days": 1,
+    "features": [
+      "iv",
+      "rv7",
+      "rv30",
+      "mom7",
+      "mom30",
+      "rsi14",
+      "iv_minus_rv30"
+    ],
+    "sample_size": 364,
+    "predicted_return": 0.004886837710405506,
+    "next_day_return_pred": 0.004886837710405506,
+    "prob_up": 0.1692934646091853,
+    "rmse": 0.03674188693164179,
+    "auc": 0.5058010312944523,
+    "model": "histgb",
+    "for_date": "2026-12-14"
   }
 ]
