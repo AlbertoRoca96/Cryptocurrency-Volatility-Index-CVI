@@ -1,6 +1,6 @@
 {
   "symbol": "BTC",
-  "ts": "2026-12-19T19:46:15Z",
+  "ts": "2026-12-19T22:59:30Z",
   "horizon_days": 1,
   "features": [
     "iv",
@@ -12,10 +12,10 @@
     "iv_minus_rv30"
   ],
   "sample_size": 364,
-  "predicted_return": -0.011099161271625047,
-  "next_day_return_pred": -0.011099161271625047,
-  "prob_up": 0.516772886664247,
-  "rmse": 0.026620534701363323,
+  "predicted_return": -0.010175199316817669,
+  "next_day_return_pred": -0.010175199316817669,
+  "prob_up": 0.6128608228719856,
+  "rmse": 0.0266261511395609,
   "auc": 0.5010004001600641,
   "model": "histgb",
   "for_date": "2026-12-19"
