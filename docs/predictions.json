@@ -1,7 +1,7 @@
 [
   {
     "symbol": "BTC",
-    "ts": "2026-12-19T15:51:08Z",
+    "ts": "2026-12-19T19:46:15Z",
     "horizon_days": 1,
     "features": [
       "iv",
@@ -13,17 +13,17 @@
       "iv_minus_rv30"
     ],
     "sample_size": 364,
-    "predicted_return": -0.00936829327751444,
-    "next_day_return_pred": -0.00936829327751444,
-    "prob_up": 0.3135624315747867,
-    "rmse": 0.026635191473740164,
+    "predicted_return": -0.011099161271625047,
+    "next_day_return_pred": -0.011099161271625047,
+    "prob_up": 0.516772886664247,
+    "rmse": 0.026620534701363323,
     "auc": 0.5010004001600641,
     "model": "histgb",
     "for_date": "2026-12-19"
   },
   {
     "symbol": "ETH",
-    "ts": "2026-12-19T15:51:09Z",
+    "ts": "2026-12-19T19:46:15Z",
     "horizon_days": 1,
     "features": [
       "iv",
@@ -35,17 +35,17 @@
       "iv_minus_rv30"
     ],
     "sample_size": 364,
-    "predicted_return": 0.008371457088174257,
-    "next_day_return_pred": 0.008371457088174257,
-    "prob_up": 0.7929857807393501,
-    "rmse": 0.03501161131273945,
+    "predicted_return": 0.01391071112998195,
+    "next_day_return_pred": 0.01391071112998195,
+    "prob_up": 0.8266823677026989,
+    "rmse": 0.03500101064245873,
     "auc": 0.49475345693833084,
     "model": "histgb",
     "for_date": "2026-12-19"
   },
   {
     "symbol": "LINK",
-    "ts": "2026-12-19T15:51:10Z",
+    "ts": "2026-12-19T19:46:16Z",
     "horizon_days": 1,
     "features": [
       "iv",
@@ -57,10 +57,10 @@
       "iv_minus_rv30"
     ],
     "sample_size": 364,
-    "predicted_return": 0.024913109277055052,
-    "next_day_return_pred": 0.024913109277055052,
-    "prob_up": 0.778600499902274,
-    "rmse": 0.03690931639451572,
+    "predicted_return": 0.02492792874502694,
+    "next_day_return_pred": 0.02492792874502694,
+    "prob_up": 0.809083294973289,
+    "rmse": 0.036915450943318384,
     "auc": 0.5061558291479621,
     "model": "histgb",
     "for_date": "2026-12-19"
