@@ -1,6 +1,6 @@
 {
   "symbol": "ETH",
-  "ts": "2026-12-19T12:01:15Z",
+  "ts": "2026-12-19T15:51:09Z",
   "horizon_days": 1,
   "features": [
     "iv",
@@ -12,10 +12,10 @@
     "iv_minus_rv30"
   ],
   "sample_size": 364,
-  "predicted_return": 0.00891954174578147,
-  "next_day_return_pred": 0.00891954174578147,
-  "prob_up": 0.8393529693910382,
-  "rmse": 0.03500755550474162,
+  "predicted_return": 0.008371457088174257,
+  "next_day_return_pred": 0.008371457088174257,
+  "prob_up": 0.7929857807393501,
+  "rmse": 0.03501161131273945,
   "auc": 0.49475345693833084,
   "model": "histgb",
   "for_date": "2026-12-19"
