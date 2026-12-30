@@ -1,7 +1,7 @@
 [
   {
     "symbol": "BTC",
-    "ts": "2026-12-30T14:06:52Z",
+    "ts": "2026-12-30T14:16:59Z",
     "horizon_days": 1,
     "features": [
       "iv",
@@ -13,17 +13,17 @@
       "iv_minus_rv30"
     ],
     "sample_size": 364,
-    "predicted_return": 0.007493960049491811,
-    "next_day_return_pred": 0.007493960049491811,
-    "prob_up": 0.8804264348191805,
-    "rmse": 0.025935435655377426,
-    "auc": 0.4965986394557823,
+    "predicted_return": 0.006009854666445557,
+    "next_day_return_pred": 0.006009854666445557,
+    "prob_up": 0.8204018259989271,
+    "rmse": 0.02605128690952005,
+    "auc": 0.5190076030412165,
     "model": "histgb",
     "for_date": "2026-12-30"
   },
   {
     "symbol": "ETH",
-    "ts": "2026-12-30T14:06:52Z",
+    "ts": "2026-12-30T14:16:59Z",
     "horizon_days": 1,
     "features": [
       "iv",
@@ -35,17 +35,17 @@
       "iv_minus_rv30"
     ],
     "sample_size": 364,
-    "predicted_return": -0.002991196664891607,
-    "next_day_return_pred": -0.002991196664891607,
-    "prob_up": 0.12769329629321882,
-    "rmse": 0.032095219558045895,
-    "auc": 0.5237650615801877,
+    "predicted_return": -0.000259140396809504,
+    "next_day_return_pred": -0.000259140396809504,
+    "prob_up": 0.22235063280705944,
+    "rmse": 0.03242200981984486,
+    "auc": 0.4908852429860833,
     "model": "histgb",
     "for_date": "2026-12-30"
   },
   {
     "symbol": "LINK",
-    "ts": "2026-12-30T14:06:53Z",
+    "ts": "2026-12-30T14:17:00Z",
     "horizon_days": 1,
     "features": [
       "iv",
@@ -57,11 +57,11 @@
       "iv_minus_rv30"
     ],
     "sample_size": 364,
-    "predicted_return": -0.0077764114310059345,
-    "next_day_return_pred": -0.0077764114310059345,
-    "prob_up": 0.2831418533608513,
-    "rmse": 0.03566861506054685,
-    "auc": 0.5204231299168852,
+    "predicted_return": -0.013898298971067483,
+    "next_day_return_pred": -0.013898298971067483,
+    "prob_up": 0.26335336114124575,
+    "rmse": 0.03602679987229004,
+    "auc": 0.5130228010133784,
     "model": "histgb",
     "for_date": "2026-12-30"
   }
