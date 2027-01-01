@@ -1,6 +1,6 @@
 {
   "symbol": "LINK",
-  "ts": "2027-01-01T14:56:14Z",
+  "ts": "2027-01-01T15:47:27Z",
   "horizon_days": 1,
   "features": [
     "iv",
@@ -12,10 +12,10 @@
     "iv_minus_rv30"
   ],
   "sample_size": 364,
-  "predicted_return": 0.002510442402286113,
-  "next_day_return_pred": 0.002510442402286113,
-  "prob_up": 0.7599406479348506,
-  "rmse": 0.036109814699899004,
+  "predicted_return": -0.009222605412425275,
+  "next_day_return_pred": -0.009222605412425275,
+  "prob_up": 0.2994317371166796,
+  "rmse": 0.03611666476598224,
   "auc": 0.49917763157894735,
   "model": "histgb",
   "for_date": "2027-01-01"
